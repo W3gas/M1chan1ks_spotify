@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("M1chan1ks_Spotify")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+307ca19fc06ccc719a0907b90665d6335002147e")]
 [assembly: System.Reflection.AssemblyProductAttribute("M1chan1ks_Spotify")]
 [assembly: System.Reflection.AssemblyTitleAttribute("M1chan1ks_Spotify")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
